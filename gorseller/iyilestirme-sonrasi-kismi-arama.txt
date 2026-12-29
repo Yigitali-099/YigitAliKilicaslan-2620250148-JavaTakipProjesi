@@ -1,0 +1,24 @@
+
+1. Oyun ekle
+2. Listele
+3. Ada göre ara
+4. Durumu güncelle
+5. Çıkış
+Seçim: Oyun adı: Platform: Tür: Durum (Oynanacak/Oynanıyor/Bitirildi): Oyun eklendi.
+
+1. Oyun ekle
+2. Listele
+3. Ada göre ara
+4. Durumu güncelle
+5. Çıkış
+Seçim: Aranacak oyun adı: 1. Portal | PC | Puzzle | Oynanacak
+
+1. Oyun ekle
+2. Listele
+3. Ada göre ara
+4. Durumu güncelle
+5. Çıkış
+Seçim: Görüşürüz.
+
+
+Exit code: 0

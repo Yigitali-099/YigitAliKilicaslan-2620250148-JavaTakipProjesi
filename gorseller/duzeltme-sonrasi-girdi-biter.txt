@@ -1,0 +1,11 @@
+
+1. Oyun ekle
+2. Listele
+3. Ada göre ara
+4. Durumu güncelle
+5. Çıkış
+Seçim: Oyun adı: Platform: 
+Girdi sona erdi. Program kapatıldı.
+
+
+Exit code: 0

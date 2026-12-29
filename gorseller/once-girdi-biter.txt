@@ -1,0 +1,14 @@
+
+1. Oyun ekle
+2. Listele
+3. Ada göre ara
+4. Durumu güncelle
+5. Çıkış
+Seçim: Oyun adı: Platform: 
+Exception in thread "main" java.util.NoSuchElementException: No line found
+	at java.base/java.util.Scanner.nextLine(Scanner.java:1690)
+	at OyunTakipB.oku(OyunTakipB.java:23)
+	at OyunTakipB.ekle(OyunTakipB.java:37)
+	at OyunTakipB.main(OyunTakipB.java:105)
+
+Exit code: 1

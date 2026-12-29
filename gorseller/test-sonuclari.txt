@@ -1,0 +1,20 @@
+
+Senaryo                     Surum      Sonuc
+-------                     -----      -----
+Boş liste                   OyunTakipA Geçti
+Boş liste                   OyunTakipB Geçti
+Boş alan                    OyunTakipA Geçti
+Boş alan                    OyunTakipB Geçti
+Ekleme ve listeleme         OyunTakipA Geçti
+Ekleme ve listeleme         OyunTakipB Geçti
+Bulunan ve bulunmayan arama OyunTakipA Geçti
+Bulunan ve bulunmayan arama OyunTakipB Geçti
+Geçersiz menü               OyunTakipA Geçti
+Geçersiz menü               OyunTakipB Geçti
+Dolu dizi                   OyunTakipA Geçti
+Dolu dizi                   OyunTakipB Geçti
+Çıkış                       OyunTakipA Geçti
+Çıkış                       OyunTakipB Geçti
+Durum güncelleme            OyunTakipA Geçti
+Durum güncelleme            OyunTakipB Geçti
+
